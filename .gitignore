@@ -4,6 +4,10 @@ __pycache__/
 .venv/
 .env
 .env.*
-/data/
+/data/*
+!/data/README.md
+!/data/tic-tac-toe.csv
 /registry/
 /outputs/
+
+/data/hitters.local.csv
