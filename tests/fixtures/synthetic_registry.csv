@@ -1,0 +1,5 @@
+name,url
+Synthetic Image Labels,https://example.org/catalog/synthetic-vision/
+Synthetic Text Labels,https://example.org/catalog/download?id=text
+Synthetic Audio Labels,https://example.org/catalog/download?id=audio
+Synthetic Rows With No URL,
